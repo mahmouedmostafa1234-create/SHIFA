@@ -1,0 +1,59 @@
+
+/* Sidebar navigation buttons */
+
+.dashboard-nav button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 14px 16px;
+  color: #87515f;
+  text-align: start;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.3s ease;
+}
+
+.dashboard-nav button svg {
+  width: 19px;
+  color: #c14a61;
+}
+
+.dashboard-nav button:hover,
+.dashboard-nav button.active {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(255, 255, 255, 0.95);
+  color: #8b0018;
+  box-shadow: 0 8px 25px rgba(139, 0, 24, 0.08);
+}
+
+/* Language-based sidebar position */
+
+.dashboard-page.arabic {
+  direction: rtl;
+}
+
+.dashboard-page.english {
+  direction: ltr;
+}
+
+.dashboard-page .dashboard-sidebar {
+  flex-shrink: 0;
+}
+
+.dashboard-page .dashboard-main {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .dashboard-nav button {
+    padding: 11px;
+    font-size: 12px;
+  }
+}
