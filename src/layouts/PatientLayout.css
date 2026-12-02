@@ -49,10 +49,9 @@
   min-width: 0;
 }
 
-/* Mobile buttons - hidden on desktop */
+/* Mobile menu button - hidden on desktop */
 
-.mobile-menu-btn,
-.sidebar-close-btn {
+.mobile-menu-btn {
   display: none;
 }
 
@@ -75,6 +74,7 @@
   }
 
   /* Arabic sidebar opens from the right */
+
   .dashboard-page.arabic .dashboard-sidebar {
     right: 0;
     left: auto;
@@ -86,6 +86,7 @@
   }
 
   /* English sidebar opens from the left */
+
   .dashboard-page.english .dashboard-sidebar {
     left: 0;
     right: auto;
@@ -95,6 +96,8 @@
   .dashboard-page.english.sidebar-open .dashboard-sidebar {
     transform: translateX(0);
   }
+
+  /* Mobile menu toggle button */
 
   .mobile-menu-btn {
     display: flex;
@@ -111,20 +114,7 @@
     cursor: pointer;
   }
 
-  .sidebar-close-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    margin: 10px;
-    border: none;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.8);
-    color: #8b0018;
-    font-size: 18px;
-    cursor: pointer;
-  }
+  /* Dark overlay */
 
   .sidebar-overlay {
     display: block;

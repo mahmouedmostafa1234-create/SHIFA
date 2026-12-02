@@ -46,7 +46,11 @@ function PatientLayout({
   }
 
   return (
-    <div className={`dashboard-page ${isArabic ? 'arabic' : 'english'} ${isSidebarOpen ? 'sidebar-open' : ''}`}>
+    <div
+      className={`dashboard-page ${isArabic ? 'arabic' : 'english'} ${
+        isSidebarOpen ? 'sidebar-open' : ''
+      }`}
+    >
 
       {isSidebarOpen && (
         <button
@@ -56,15 +60,10 @@ function PatientLayout({
         />
       )}
 
-      <aside className="dashboard-sidebar" dir={isArabic ? 'rtl' : 'ltr'}>
-
-        <button
-          className="sidebar-close-btn"
-          onClick={() => setIsSidebarOpen(false)}
-          aria-label="Close menu"
-        >
-          <FontAwesomeIcon icon={faXmark} />
-        </button>
+      <aside
+        className="dashboard-sidebar"
+        dir={isArabic ? 'rtl' : 'ltr'}
+      >
 
         <h2 className="dashboard-logo">
           شفا <span>SHIFA</span>
@@ -88,14 +87,20 @@ function PatientLayout({
           ))}
         </nav>
 
-        <button className="dashboard-logout" onClick={handleLogout}>
+        <button
+          className="dashboard-logout"
+          onClick={handleLogout}
+        >
           <FontAwesomeIcon icon={faRightFromBracket} />
           {isArabic ? 'تسجيل الخروج' : 'Logout'}
         </button>
 
       </aside>
 
-      <main className="dashboard-main" dir={isArabic ? 'rtl' : 'ltr'}>
+      <main
+        className="dashboard-main"
+        dir={isArabic ? 'rtl' : 'ltr'}
+      >
 
         <header className="dashboard-header glass-card">
 
@@ -104,7 +109,9 @@ function PatientLayout({
             onClick={() => setIsSidebarOpen(!isSidebarOpen)}
             aria-label="Toggle sidebar"
           >
-            <FontAwesomeIcon icon={isSidebarOpen ? faXmark : faBars} />
+            <FontAwesomeIcon
+              icon={isSidebarOpen ? faXmark : faBars}
+            />
           </button>
 
           <div>
@@ -135,6 +142,7 @@ function PatientLayout({
 
       {isLoading && (
         <div className="dashboard-language-loading" dir="ltr">
+
           <h2 className="loading-logo">
             شفا <span>SHIFA</span>
           </h2>
@@ -146,6 +154,7 @@ function PatientLayout({
               ? 'جارٍ تغيير اللغة...'
               : 'Changing language...'}
           </p>
+
         </div>
       )}
 
